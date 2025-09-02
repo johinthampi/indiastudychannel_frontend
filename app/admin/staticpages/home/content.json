@@ -1,0 +1,34 @@
+{
+  "title": "Home",
+  "name": "Home",
+  "slug": "home",
+  "status": false,
+  "fields": [
+    {
+      "name": "title",
+      "type": "text",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    }
+  ],
+  "content": {
+    "fields": [
+      {
+        "name": "title",
+        "type": "text",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      }
+    ],
+    "short_description": "",
+    "sections": [
+      {
+        "heading": "title",
+        "content": "",
+        "width": "full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Home",
+  "name": "Home",
+  "slug": "homes",
+  "status": true,
+  "fields": [
+    {
+      "name": "Title",
+      "type": "text",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    },
+    {
+      "name": "Text Area",
+      "type": "textarea",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    },
+    {
+      "name": "Rich Text Editor",
+      "type": "rich_text",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    },
+    {
+      "name": "Short Description",
+      "type": "short_description",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    }
+  ],
+  "content": {
+    "fields": [
+      {
+        "name": "Title",
+        "type": "text",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      },
+      {
+        "name": "Text Area",
+        "type": "textarea",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      },
+      {
+        "name": "Rich Text Editor",
+        "type": "rich_text",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      },
+      {
+        "name": "Short Description",
+        "type": "short_description",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      }
+    ],
+    "short_description": "",
+    "sections": [
+      {
+        "heading": "Title",
+        "content": "",
+        "width": "full"
+      },
+      {
+        "heading": "Text Area",
+        "content": "",
+        "width": "full"
+      },
+      {
+        "heading": "Rich Text Editor",
+        "content": "",
+        "width": "full"
+      },
+      {
+        "heading": "Short Description",
+        "content": "",
+        "width": "full"
+      }
+    ]
+  }
+}

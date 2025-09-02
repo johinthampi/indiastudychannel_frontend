@@ -1,0 +1,34 @@
+{
+  "title": "about",
+  "name": "about",
+  "slug": "about",
+  "status": false,
+  "fields": [
+    {
+      "name": "Title",
+      "type": "text",
+      "width": "full",
+      "enabled": true,
+      "content": ""
+    }
+  ],
+  "content": {
+    "fields": [
+      {
+        "name": "Title",
+        "type": "text",
+        "width": "full",
+        "enabled": true,
+        "content": ""
+      }
+    ],
+    "short_description": "",
+    "sections": [
+      {
+        "heading": "Title",
+        "content": "",
+        "width": "full"
+      }
+    ]
+  }
+}
